@@ -12,8 +12,8 @@ Welcome to my Official Repository for the 1st-Semester Web Development Practical
 
 ## 👤 Engineering Scholar Profile
 
-* **Name:** Kavyansh Verma
+* **Name:** Lakshay Giri
 * **Course:** B.Tech (Computer Science & Engineering)
 * **Academic Year:** 2026-2027
 * **Branch & Section:** CSE AIML-3
-* **Admission Number:** 2026B15310152
+* **Admission Number:** 2026B15310189
